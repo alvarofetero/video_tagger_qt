@@ -1,12 +1,23 @@
 [
-    "Nico",
+    "Trans/of",
+    "Trans/de",
+    "Defensa",
+    "Ataque",
     "Gol",
     "Portero",
-    "Jugada destacada",
+    "Directo",
+    "Combinativo",
     "Salida de balón",
-    "Recuperación",
-    "Defensa",
+    "Izquierda",
+    "Derecha",
     "Presión t/pérdida",
     "ABP",
-    "Ataque posicional"
+    "Contra",
+    "Centro lat",
+    "Laterales",
+    "Centrales",
+    "Extremos",
+    "Debilidad",
+    "Fortaleza"
+
 ]
